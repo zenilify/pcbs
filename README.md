@@ -7,7 +7,7 @@ Mirrored on BoardRepo: <https://boardrepo.com/zenilify>
 
 | Path | What lives there |
 |---|---|
-| `boards/NNN-name/` | One KiCad project per folder (`.kicad_pro`, `.kicad_sch`, `.kicad_pcb`) plus its own `README.md` |
+| `boards/name/` | One KiCad project per folder (`.kicad_pro`, `.kicad_sch`, `.kicad_pcb`) plus its own `README.md` |
 | `lib/symbols`, `lib/footprints`, `lib/3dmodels` | Shared project-local libraries for parts the stock KiCad libraries lack |
 | `docs/` | Tooling notes and the learning path |
 | `_refs/` | Reference designs pulled for study. Git-ignored, never committed |
@@ -16,7 +16,7 @@ Mirrored on BoardRepo: <https://boardrepo.com/zenilify>
 
 | # | Board | Status |
 |---|---|---|
-| 001 | [XIAO ESP32-S3 sensor carrier](boards/001-xiao-s3-sensor-carrier/) | spec written, schematic not started |
+| 001 | [XIAO ESP32-S3 sensor carrier](boards/xiao-s3-sensor-carrier/) | project created, schematic not started |
 
 ## Workflow
 

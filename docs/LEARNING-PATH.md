@@ -7,8 +7,8 @@ they get harder.
 
 | Step | Do | Done when |
 |---|---|---|
-| 1 | Fill in the *Measure before drawing* table in `boards/001-xiao-s3-sensor-carrier/README.md` | every row has an answer |
-| 2 | KiCad → *File → New Project*, folder `boards/001-xiao-s3-sensor-carrier`, name `xiao-s3-sensor-carrier` | the three project files exist |
+| 1 | Fill in the *Measure before drawing* table in `boards/xiao-s3-sensor-carrier/README.md` | every row has an answer |
+| 2 | KiCad → *File → New Project*, folder `boards/xiao-s3-sensor-carrier`, name `xiao-s3-sensor-carrier` | the three project files exist |
 | 3 | Schematic: place `Connector:Conn_01x07_Socket` ×2, `Conn_01x04_Socket` ×3, `Device:R` ×2, `Device:C`, power symbols; name nets with labels (`SDA`, `SCL`, `3V3`, `GND`) | `kicad-cli sch erc` reports 0 violations |
 | 4 | Assign footprints (`Connector_PinSocket_2.54mm`, `Resistor_THT`, `Capacitor_THT`) | every symbol has a footprint |
 | 5 | PCB: *Update PCB from Schematic*, draw the outline on `Edge.Cuts`, place parts using the measured row spacing, route, add the bottom ground pour | `kicad-cli pcb drc --schematic-parity` reports 0 |

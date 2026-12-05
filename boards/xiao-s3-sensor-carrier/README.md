@@ -5,8 +5,7 @@ Seeed XIAO ESP32-S3 with plug-in headers for I²C modules already on the bench.
 First board, chosen because every joint can be hand-soldered and every part is
 already in `electronics-learning/INVENTORY.md`.
 
-Status: **spec only**. The KiCad project is created in step 2 of
-[the learning path](../../docs/LEARNING-PATH.md).
+Status: **project created, schematic empty**.
 
 ## Requirements
 
