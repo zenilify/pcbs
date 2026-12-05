@@ -29,4 +29,5 @@ See [docs/TOOLING.md](docs/TOOLING.md) for the commands and [docs/LEARNING-PATH.
 
 ## License
 
-Not chosen yet. Until a `LICENSE` file is added, all rights are reserved.
+Hardware designs in this repository are licensed under the
+[CERN Open Hardware Licence Version 2 - Permissive](LICENSE) (`CERN-OHL-P-2.0`).
